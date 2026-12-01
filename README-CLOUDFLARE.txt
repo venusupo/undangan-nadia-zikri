@@ -28,6 +28,7 @@ LANGKAH RINGKAS
 CATATAN
 - Fungsi API menggunakan binding bernama DB. Huruf besar-kecil harus sama persis.
 - Database D1 dibuat terpisah dari file website; jangan upload schema.sql sebagai asset
+Deployment test - Nadia dan Zikri.
   dan jangan letakkan database di folder assets.
 - Jangan membagikan kredensial Cloudflare atau GitHub kepada siapa pun.
 - Domain khusus dapat disambungkan setelah alamat *.pages.dev berhasil diuji.
