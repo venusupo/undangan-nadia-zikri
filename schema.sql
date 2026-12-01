@@ -1,8 +1,0 @@
-CREATE TABLE IF NOT EXISTS wishes (
-  id INTEGER PRIMARY KEY AUTOINCREMENT,
-  name TEXT NOT NULL CHECK(length(name) <= 80),
-  message TEXT NOT NULL CHECK(length(message) <= 1000),
-  created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
-);
-
-CREATE INDEX IF NOT EXISTS idx_wishes_id ON wishes(id DESC);
