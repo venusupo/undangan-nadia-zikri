@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#263d2b">
+<title>The Wedding of Nadia & Zikri</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Pixelify+Sans:wght@500;600;700&display=swap');
+:root{--ink:#293629;--cream:#fff4d7;--paper:#f8e7b9;--green:#365b3c;--deep:#233c2b;--gold:#d69b3d;--pink:#f4a9b6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#20372b url("assets/cover-stardew-garden.webp") center center / cover fixed no-repeat;color:var(--ink);font-family:Nunito,system-ui,sans-serif}
+.pixel{font-family:"Pixelify Sans",monospace;line-height:1.25;letter-spacing:0}
+section{min-height:100svh;padding:70px 18px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+section:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,45,35,.34),rgba(24,45,35,.48));pointer-events:none}
+.wrap{position:relative;z-index:1;width:min(900px,100%);margin:auto}
+.panel{position:relative;background:linear-gradient(180deg,#ffe8b9f5 0%,#f6d99ff5 48%,#f2d093f5 100%);border:7px solid transparent;border-image:linear-gradient(135deg,#6e4228,#f8d99a 18%,#9a6138 42%,#f8d99a 68%,#714328) 1;box-shadow:0 7px 0 #18291d,inset 0 0 0 2px #fff0c9;padding:clamp(22px,4vw,40px);border-radius:2px}
+.panel:before,.panel:after{position:absolute;z-index:2;color:#f7c2a0;text-shadow:1px 2px #6e4228,2px 3px #fff0c9;font-size:26px;line-height:1;pointer-events:none}
+.panel:before{content:"✿";top:-13px;left:-11px}
+.panel:after{content:"✿";bottom:-13px;right:-11px}
+.family-card,.event,.timebox,.wish{background:linear-gradient(180deg,#ffedc9,#f5dba8);border:4px solid #a36d36;box-shadow:inset 0 0 0 2px #fff5d9,0 4px 0 #68442a;border-radius:2px}
+.event{padding:17px 10px}.timebox{padding:12px 14px}.wish{border-left:5px solid #7d9a56}
+.gallery img{border:6px solid #a36d36;outline:2px solid #f8d99a;box-shadow:0 5px #754b2c}
+.map{border:6px solid #a36d36;outline:2px solid #f8d99a}
+input,textarea{border:4px solid #a36d36;box-shadow:inset 0 0 0 2px #fff5d9;background:#fff0d0}
+.kicker{font-size:15px;font-family:"Pixelify Sans",monospace;color:#6e512d;text-align:center;margin:0 0 12px}
+h1,h2,h3{margin:0 0 18px;text-align:center}h1{font-size:clamp(26px,5vw,44px);font-family:"Pixelify Sans",monospace;color:#fff0c5;text-shadow:2px 2px #28452e,4px 4px #15291b;line-height:1.2}h2{font-size:clamp(22px,3.8vw,32px);font-family:"Pixelify Sans",monospace;color:#41623d;line-height:1.25}.sub{text-align:center;line-height:1.8}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#9b6138;color:#fff2cf;border:4px solid #f6d79a;border-bottom-width:7px;padding:13px 20px;font-weight:900;text-decoration:none;cursor:pointer;border-radius:5px;font-family:"Pixelify Sans",Nunito,sans-serif;font-size:18px;box-shadow:0 4px 0 #593821}.btn:active{transform:translateY(3px);border-bottom-width:3px}.center{text-align:center}.small{font-size:13px;line-height:1.8}
+#cover{padding:0;min-height:100svh;background:url("assets/cover-stardew-garden.webp") center center/cover no-repeat}
+.cover-scene{position:relative;width:100%;height:100svh;min-height:620px;max-height:1100px;background:url("assets/cover-stardew-garden.webp") center center/cover no-repeat}
+.guest-tag{position:absolute;left:50%;top:66%;transform:translateX(-50%);width:min(74%,420px);padding:9px 12px;text-align:center;background:#fff0c9e8;border:3px solid #986337;outline:2px solid #f8d99a;box-shadow:0 4px #543822;color:#563a27}
+.guest-tag .pixel{display:block;font-size:clamp(12px,2vw,17px);color:#8a5734}
+.guest-tag small{display:block;font-size:11px;margin-top:3px}
+.guest-tag strong{display:block;font-family:"Pixelify Sans",monospace;font-size:clamp(17px,3vw,24px);overflow-wrap:anywhere}
+.cover-open{position:absolute;left:50%;top:55%;transform:translate(-50%,-50%);width:min(42%,380px);height:7.5%;min-height:48px;border:0;background:transparent;cursor:pointer}
+.cover-open:focus-visible{outline:4px dashed #fff2c9;outline-offset:4px}
+.cover-card{max-width:690px;margin:0 auto;text-align:center;background:linear-gradient(180deg,#fff0c9ed,#f4d89be8);padding:20px 24px;border:5px solid #986337;outline:3px solid #f8d99a;box-shadow:0 8px 0 #17291d;position:relative;top:-24px}.cover-card h2{font-family:"Pixelify Sans",monospace;font-size:clamp(25px,5vw,42px);margin:4px 0 8px}.cover-card .kicker{font-size:clamp(14px,2.5vw,20px);font-family:"Pixelify Sans",monospace}.cover-card .small{margin:6px 0}
+#guest{font-size:19px;color:#31553a;overflow-wrap:anywhere}
+.hero{background:transparent}
+.hero-inner{text-align:center}
+.hero .panel{max-width:680px;margin:auto}
+.names{font-size:clamp(22px,4.5vw,34px);color:#31563b;line-height:1.5;text-shadow:1px 1px #fff0c5}
+
+.hero .names{display:inline-block;color:#69472e;text-shadow:1px 1px #fff0c5,0 2px 0 #d7b47b;animation:names-soft-appear .75s ease-out both}
+@keyframes names-soft-appear{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.hero .names{animation:none}}
+
+#family{background:transparent}
+.family-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.family-card{background:#fff4d8;border:3px solid #a36d36;padding:20px;text-align:center;line-height:1.9}.family-card h3{font-size:12px;color:#42613c}
+#details{background:transparent}
+.countdown{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:22px 0}.timebox{background:#35583a;color:#fff1c9;padding:12px 14px;border:3px solid #c99a4c;min-width:70px;text-align:center}.timebox b{display:block;font-size:22px}.timebox span{font-size:10px}
+.event-list{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}.event{background:#fff3d3;border:3px solid #9c6938;padding:17px 10px;text-align:center}.event h3{font-size:12px;color:#42613c}.event strong{font-size:15px}
+#gallery{background:transparent}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.gallery img{width:100%;height:360px;object-fit:cover;border:5px solid #f3d69a;box-shadow:0 5px #754b2c;image-rendering:auto}
+#location{background:transparent}
+.map{width:100%;height:340px;border:4px solid #986534;background:#ddd}
+#guestbook{background:transparent}
+input,textarea{width:100%;padding:12px;border:3px solid #a5753e;background:#fffaf0;font:inherit;margin:6px 0 12px}textarea{min-height:100px;resize:vertical}.wishes{max-height:250px;overflow:auto;margin-top:16px}.wish{background:#fff8e7;border-left:5px solid #7d9a56;padding:10px;margin:8px 0;line-height:1.6}
+#gift{background:transparent}
+.account{font-size:clamp(20px,5vw,28px);font-weight:900;letter-spacing:2px;color:#345638}
+#closing{min-height:75svh;background:transparent}
+footer{padding:20px;text-align:center;color:#e7d8b4;font-size:11px}
+.music{position:fixed;right:14px;top:14px;z-index:9;background:#fff0cb;border:3px solid #8c5c30;padding:9px 12px;font-weight:800;cursor:pointer}
+/* Family pop-up slides and floral wooden signboard styling */
+.family-wrap{display:flex;flex-direction:column;align-items:center;gap:14px}
+.family-heading{position:relative;background:linear-gradient(180deg,#ffe7b6,#f3cf8e);border:6px solid #a36d36;outline:2px solid #f8d99a;box-shadow:0 5px 0 #583820;padding:12px 26px 8px;min-width:min(100%,420px);text-align:center;animation:plaque-pop .65s cubic-bezier(.18,.85,.28,1.2) both}
+.family-heading .kicker{margin:0 0 4px}.family-heading h2{margin:0}
+.family-carousel{width:min(590px,100%);min-height:565px;position:relative;display:grid;place-items:center;overflow:visible}
+.family-slide{grid-area:1/1;width:100%;display:flex;flex-direction:column;align-items:center;gap:12px;opacity:0;visibility:hidden;transform:translateY(22px) scale(.94);pointer-events:none;transition:opacity .35s ease,transform .45s cubic-bezier(.2,.8,.2,1),visibility .35s}
+.family-slide.active{opacity:1;visibility:visible;transform:translateY(0) scale(1);pointer-events:auto}
+.family-character{height:310px;width:100%;overflow:visible;display:flex;align-items:flex-end;justify-content:center;filter:drop-shadow(0 8px 4px #1c302b66);animation:character-pop .72s cubic-bezier(.18,.85,.28,1.25) both}
+.family-slide:not(.active) .family-character{animation:none}
+.family-character img{display:block;height:100%;width:auto;max-width:100%;object-fit:contain;object-position:center bottom;overflow:visible;image-rendering:pixelated;mix-blend-mode:normal}
+.family-plaque{position:relative;width:min(100%,540px);text-align:center;background:linear-gradient(180deg,#ffe9bd,#f5d49a 55%,#eec786);border:7px solid transparent;border-image:linear-gradient(135deg,#6e4228,#f8d99a 18%,#9a6138 42%,#f8d99a 68%,#714328) 1;box-shadow:0 7px 0 #392b20,inset 0 0 0 2px #fff2cf;padding:20px 28px 22px;animation:plaque-pop .58s .13s cubic-bezier(.18,.85,.28,1.2) both}
+.family-plaque h2{font-size:clamp(23px,4vw,32px);margin:4px 0 10px;color:#69472e}
+.family-plaque p:last-child{margin:0;line-height:1.75}
+.plaque-flower{position:absolute;top:-17px;font-size:28px;color:#f7b3ad;text-shadow:2px 2px #764a2e,3px 3px #fff0c9}
+.plaque-flower.left{left:-13px}.plaque-flower.right{right:-13px}
+.family-controls{display:flex;align-items:center;justify-content:center;gap:22px}
+.family-controls .btn{min-width:54px;padding:9px 14px}.family-controls .btn:disabled{opacity:.48;cursor:not-allowed;transform:none}
+
+.family-verse{color:#fff0c9;text-shadow:1px 2px #253c2d;max-width:620px}
+@keyframes plaque-pop{0%{opacity:0;transform:translateY(26px) scale(.88)}75%{opacity:1;transform:translateY(-4px) scale(1.02)}100%{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes character-pop{0%{opacity:0;transform:translateY(40px) scale(.72)}70%{opacity:1;transform:translateY(-8px) scale(1.04)}100%{opacity:1;transform:translateY(0) scale(1)}}
+@media(max-width:650px){.family-carousel{min-height:535px}.family-character{height:275px}.family-plaque{padding:18px 18px 20px}.family-heading{min-width:0;width:100%}.family-verse{font-size:12px}.family-controls{gap:12px;flex-wrap:wrap}.family-controls .btn{font-size:14px;padding:10px 12px}}
+@media(max-width:650px){#cover{padding:0}.cover-scene{height:100svh;min-height:620px;background-size:cover;background-position:center}.guest-tag{top:66%;width:78%;padding:7px 9px}.cover-open{top:55%;width:46%;height:7%;min-height:42px}#home{background-size:auto 100%;background-position:center center}section{padding:55px 14px}.family-grid,.event-list{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.gallery img{height:auto;max-height:520px;object-fit:contain;background:#263c2c}.map{height:300px}.pixel{font-size:16px}}
+
+/* Cover rebuilt from the user's supplied reference poster */
+#cover{padding:0;min-height:100svh;height:100svh;background:#8e78a6}
+.cover-scene{position:relative;width:100%;height:100svh;min-height:0;max-height:none;background-image:url("assets/cover-reference.webp");background-position:center center;background-repeat:no-repeat;background-size:cover;overflow:hidden}
+.cover-guest-name{position:absolute;left:15%;top:73.0%;width:70%;height:4.0%;display:flex;align-items:center;justify-content:center;text-align:center;color:#68432f;font-family:"Pixelify Sans",monospace;font-size:clamp(15px,2.6vw,27px);font-weight:600;line-height:1.1;overflow-wrap:anywhere;text-shadow:0 1px #f9dfb4;pointer-events:none}
+.cover-open{position:absolute;left:50%;top:91.5%;transform:translate(-50%,-50%);width:48%;height:7.2%;min-height:44px;border:0;background:transparent;cursor:pointer;border-radius:8px}
+.cover-open:focus-visible{outline:4px dashed #fff2c9;outline-offset:4px}
+/* Keep the music icon aligned with the icon printed in the reference cover. */
+.music{right:2%;top:1.6%;width:clamp(44px,7vw,70px);aspect-ratio:1;height:auto;padding:0;border:4px solid #87512f;border-radius:9px;background:linear-gradient(145deg,#ffe5ae,#d69a58);box-shadow:0 3px 0 #5e3927;color:#56341f;font-size:0;cursor:pointer}
+.music::before{content:"♫";display:grid;place-items:center;width:100%;height:100%;font-family:Georgia,serif;font-size:clamp(23px,4vw,36px);font-weight:900;color:#59351f;text-shadow:1px 1px #fbe0ac}
+.music:focus-visible{outline:3px dashed #fff2c9;outline-offset:3px}
+.family-character{height:290px}
+.family-character img{height:100%;width:auto;max-width:230px;object-fit:contain;image-rendering:auto;mix-blend-mode:normal}
+.family-slide[data-slide="1"] .family-character img{max-width:220px}
+.family-counter{display:inline-flex;align-items:center;justify-content:center;min-width:76px;white-space:nowrap}
+@media(min-aspect-ratio: 2/3){.cover-scene{background-size:auto 100%;background-color:#8e78a6}}
+@media(max-width:650px){.cover-scene{background-size:cover;background-position:center center}.cover-guest-name{left:12%;width:76%;top:73.55%;height:4.2%;font-size:clamp(13px,4vw,19px)}.cover-open{top:91.3%;width:55%;height:7%;min-height:42px}.music{right:2%;top:1.5%;width:48px;min-width:44px}.family-character{height:250px}}
+
+</style>
+</head>
+<body>
+<audio id="weddingAudio" src="assets/wedding-song.mp3" preload="metadata" loop></audio>\n<button class="music" id="musicBtn" aria-label="Musik">♫ Musik: OFF</button>
+
+<section id="cover" aria-label="Sampul undangan">
+ <div class="cover-scene">
+  <div class="cover-guest-name">Halo, <span id="guest">Tamu Undangan</span>!</div>
+  <button class="cover-open" id="openInvite" aria-label="Buka undangan"></button>
+ </div>
+</section>
+
+<section class="hero" id="home">
+ <div class="wrap hero-inner">
+  <p class="pixel kicker" style="color:#fff1c9">YOU ARE INVITED</p>
+
+  <div class="panel">
+   <p class="pixel kicker">THE WEDDING OF</p>
+   <h1 class="names pixel" aria-label="Nadia dan Zikri">Nadia <span style="color:#b97956">&</span> Zikri</h1>
+   <p class="sub">25 Desember 2026 · Medan</p>
+   <p class="small center">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيْمِ<br>Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan pernikahan kami.</p>
+   <div class="center"><a class="btn" href="#family">MULAI PETUALANGAN ↓</a></div>
+  </div>
+ </div>
+</section>
+
+<section id="family">
+ <div class="wrap family-wrap">
+  <div class="family-heading">
+   <p class="pixel kicker">OUR FAMILIES</p>
+   <h2>Dengan Memohon Restu</h2>
+  </div>
+  <div class="family-carousel" aria-live="polite">
+   <article class="family-slide active" data-slide="0">
+    <div class="family-character bride-character"><img src="assets/bride-sprite.png" alt="Karakter Nadia dengan hijab dan gaun pengantin"></div>
+    <div class="family-plaque">
+     <span class="plaque-flower left">✿</span><span class="plaque-flower right">✿</span>
+     <p class="pixel kicker">CALON MEMPELAI WANITA</p>
+     <h2>Nadia Siti Namirah</h2>
+     <p>Anak kedua dari Bapak Bambang Imam Hendrajaya dan Ibu Liza Yulia Risanti</p>
+    </div>
+   </article>
+   <article class="family-slide" data-slide="1" aria-hidden="true">
+    <div class="family-character groom-character"><img src="assets/groom-sprite.png" alt="Karakter Zikri dengan rambut keriting dan kacamata"></div>
+    <div class="family-plaque">
+     <span class="plaque-flower left">✿</span><span class="plaque-flower right">✿</span>
+     <p class="pixel kicker">CALON MEMPELAI PRIA</p>
+     <h2>Hammad Zikri Nasution</h2>
+     <p>Anak keenam dari Bapak Ahwani Nasution (alm) dan Ibu Elfi Elida Lubis</p>
+    </div>
+   </article>
+  </div>
+  <div class="family-controls">
+   <button class="btn family-prev" type="button" aria-label="Slide sebelumnya">◀ SEBELUMNYA</button>
+   <button class="btn family-next" type="button" aria-label="Slide berikutnya">BERIKUTNYA ▶</button>
+  </div>
+  <p class="small center family-verse">“Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup...” (QS. Ar-Rum: 21)</p>
+ </div>
+</section>
+
+<section id="details">
+ <div class="wrap"><div class="panel">
+  <p class="pixel kicker">SAVE THE DATE</p><h2>Menuju Hari Bahagia</h2>
+  <p class="center">Jumat, 25 Desember 2026</p>
+  <div class="countdown" id="countdown">
+   <div class="timebox"><b id="days">--</b><span>HARI</span></div><div class="timebox"><b id="hours">--</b><span>JAM</span></div><div class="timebox"><b id="mins">--</b><span>MENIT</span></div><div class="timebox"><b id="secs">--</b><span>DETIK</span></div>
+  </div>
+  <h2>Wedding Event</h2>
+  <div class="event-list">
+   <div class="event"><h3>AKAD NIKAH</h3><strong>09:00 WIB</strong></div>
+   <div class="event"><h3>RESEPSI</h3><strong>13:00–17:00 WIB</strong></div>
+   <div class="event"><h3>AFTER PARTY</h3><strong>19:30–22:30 WIB</strong></div>
+  </div>
+  <h2 style="margin-top:28px">Jalaraya Coffee</h2>
+  <p class="center small">Jl. Sei Batang Hari No. 64, Babura Sunggal, Kec. Medan Sunggal, Kota Medan</p>
+ </div></div>
+</section>
+
+<section id="gallery">
+ <div class="wrap"><div class="panel">
+  <p class="pixel kicker">OUR LITTLE MOMENT</p><h2>Sepenggal Kisah Kami</h2>
+  <p class="sub small">Tiga potongan cerita sebelum memulai petualangan baru.</p>
+  <div class="gallery">
+   <img src="assets/prewed-1.webp" alt="Foto prewedding Nadia dan Zikri 1">
+   <img src="assets/prewed-2.webp" alt="Foto prewedding Nadia dan Zikri 2">
+   <img src="assets/prewed-3.webp" alt="Foto prewedding Nadia dan Zikri 3">
+  </div>
+ </div></div>
+</section>
+
+<section id="location">
+ <div class="wrap"><div class="panel">
+  <p class="pixel kicker">FIND OUR PLACE</p><h2>Location</h2>
+  <p class="center small">Jalaraya Coffee · Medan, Sumatera Utara</p>
+  <iframe class="map" title="Peta Jalaraya Coffee" loading="lazy" src="https://maps.google.com/maps?q=Jalaraya%20Coffee%2C%20Jl.%20Sei%20Batang%20Hari%20No.64%2C%20Medan&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+  <p class="center" style="margin-top:18px"><a class="btn" target="_blank" rel="noopener" href="https://share.google/yXizOtgmvu5ww4dRt">BUKA GOOGLE MAPS ↗</a></p>
+ </div></div>
+</section>
+
+<section id="guestbook">
+ <div class="wrap"><div class="panel">
+  <p class="pixel kicker">MESSAGE BOARD</p><h2>Ucapan dan Doa</h2>
+  <p class="center small">Tinggalkan doa dan ucapan terbaik untuk perjalanan baru kami.</p>
+  <form id="wishForm">
+   <label for="wishName">Nama</label><input id="wishName" name="name" maxlength="80" required placeholder="Nama kamu">
+   <label for="wishText">Ucapan dan doa</label><textarea id="wishText" name="message" maxlength="1000" required placeholder="Tuliskan ucapanmu di sini..."></textarea>
+   <button class="btn" type="submit">KIRIM UCAPAN ✿</button>
+  </form>
+  <p class="small" id="wishStatus" role="status"></p>
+  <div class="wishes" id="wishes"></div>
+ </div></div>
+</section>
+
+<section id="gift">
+ <div class="wrap"><div class="panel center">
+  <p class="pixel kicker">A LITTLE GIFT</p><h2>Tanda Kasih</h2>
+  <p class="small">Doa restu Anda merupakan hadiah terindah bagi kami. Namun, apabila ingin berbagi tanda kasih, dapat melalui rekening berikut.</p>
+  <p><b>Bank BCA</b></p><p class="account" id="account">8375206141</p><p>a.n. Nadia Siti Namirah</p>
+  <button class="btn" id="copyAccount">SALIN NOMOR REKENING</button>
+  <p class="small" id="copyStatus"></p>
+ </div></div>
+</section>
+
+<section id="closing">
+ <div class="wrap"><div class="panel center">
+  <p class="pixel kicker">THE END? NO, A NEW BEGINNING</p>
+  <h2>Terima Kasih</h2>
+  <p class="small">Merupakan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+  <h2 style="margin-top:24px">Nadia & Zikri</h2>
+  <p class="pixel kicker">25 · 12 · 2026</p>
+ </div></div>
+</section>
+<footer>Made with love · The Wedding of Nadia & Zikri</footer>
+
+<script>
+const pathName = decodeURIComponent(location.pathname.split('/').filter(Boolean).pop() || '');
+const queryName = new URLSearchParams(location.search).get('to');
+const guestName = queryName || (pathName && pathName !== 'index.html' ? pathName.replace(/[-_+]/g,' ') : 'Tamu Undangan');
+document.getElementById('guest').textContent = guestName;
+document.getElementById('openInvite').addEventListener('click',()=>{
+ document.getElementById('home').scrollIntoView({behavior:'smooth'});
+ startMusic();
+});
+const familySlides=[...document.querySelectorAll('.family-slide')];
+let familyIndex=0;
+function showFamilySlide(next){
+ familyIndex=Math.max(0,Math.min(1,Number(next)||0));
+ familySlides.forEach((slide,i)=>{
+  const active=i===familyIndex;
+  slide.classList.toggle('active',active);
+  slide.setAttribute('aria-hidden',String(!active));
+  if(active){slide.querySelector('.family-character').style.animation='none';void slide.offsetWidth;slide.querySelector('.family-character').style.animation='character-pop .72s cubic-bezier(.18,.85,.28,1.25) both';slide.querySelector('.family-plaque').style.animation='none';void slide.offsetWidth;slide.querySelector('.family-plaque').style.animation='plaque-pop .58s .13s cubic-bezier(.18,.85,.28,1.2) both';}
+ });
+ document.querySelector('.family-prev').disabled = familyIndex === 0;
+ document.querySelector('.family-next').disabled = familyIndex === 1;
+}
+document.querySelector('.family-prev').addEventListener('click',()=>showFamilySlide(Math.max(0,familyIndex-1)));
+document.querySelector('.family-next').addEventListener('click',()=>showFamilySlide(Math.min(1,familyIndex+1)));
+showFamilySlide(0);
+const target = new Date('2026-12-25T09:00:00+07:00').getTime();
+function tick(){
+ let d=Math.max(0,target-Date.now());
+ const vals={days:Math.floor(d/86400000),hours:Math.floor(d/3600000)%24,mins:Math.floor(d/60000)%60,secs:Math.floor(d/1000)%60};
+ Object.entries(vals).forEach(([k,v])=>document.getElementById(k).textContent=String(v).padStart(2,'0'));
+}
+tick();setInterval(tick,1000);
+
+// Memutar file musik yang diberikan pengguna. Browser memerlukan interaksi pertama.
+const weddingAudio=document.getElementById('weddingAudio');
+let musicOn=false;
+async function startMusic(){
+ try{
+  await weddingAudio.play();
+  musicOn=true;
+  document.getElementById('musicBtn').textContent='♫ Musik: ON';
+ }catch(e){
+  musicOn=false;
+  document.getElementById('musicBtn').textContent='♫ Tekan untuk musik';
+ }
+}
+function stopMusic(){
+ weddingAudio.pause();
+ musicOn=false;
+ document.getElementById('musicBtn').textContent='♫ Musik: OFF';
+}
+document.getElementById('musicBtn').addEventListener('click',()=>musicOn?stopMusic():startMusic());
+
+// Guestbook needs the Cloudflare Pages Function + D1 database described in README.
+async function loadWishes(){
+ try{const r=await fetch('/api/wishes');if(!r.ok)return;const data=await r.json();
+  document.getElementById('wishes').innerHTML='';
+  data.wishes.forEach(w=>{const div=document.createElement('div');div.className='wish';const b=document.createElement('b');b.textContent=w.name;const p=document.createElement('div');p.textContent=w.message;div.append(b,p);document.getElementById('wishes').append(div)});
+ }catch(e){}
+}
+document.getElementById('wishForm').addEventListener('submit',async e=>{
+ e.preventDefault();const status=document.getElementById('wishStatus');status.textContent='Mengirim...';
+ const body={name:document.getElementById('wishName').value.trim(),message:document.getElementById('wishText').value.trim()};
+ try{const r=await fetch('/api/wishes',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+  if(!r.ok)throw new Error('Belum terhubung ke database');status.textContent='Terima kasih! Ucapanmu berhasil dikirim.';e.target.reset();loadWishes();
+ }catch(err){status.textContent='Fitur ucapan perlu diaktifkan dengan Cloudflare D1. Silakan hubungi pemilik undangan untuk menyampaikan doa.'}
+});
+loadWishes();
+document.getElementById('copyAccount').addEventListener('click',async()=>{
+ try{await navigator.clipboard.writeText('8375206141');document.getElementById('copyStatus').textContent='Nomor rekening berhasil disalin.'}
+ catch(e){document.getElementById('copyStatus').textContent='Nomor rekening: 8375206141'}
+});
+</script>
+</body></html>
